@@ -1,0 +1,30 @@
+---
+description: Push project code to the default GitHub repository when the user asks
+alwaysApply: true
+---
+
+# GitHub Push (be10xpersonalportfolio)
+
+When the user asks to push code to GitHub (or similar: "push to github", "upload to github", "commit and push"):
+
+## Default repository
+
+- **Remote URL:** `https://github.com/vanshaj7-hub/be10xpersonalportfolio.git`
+- **Default branch:** `main`
+- **Repo root:** workspace root (`CursorAI-Be10x/`), which includes `portfolio/` and `README.md`
+
+## Workflow
+
+1. Confirm git is initialized at the workspace root. If not, run `git init`, set branch to `main`, and add the remote above.
+2. Run in parallel: `git status`, `git diff`, `git log -1 --oneline` (if commits exist).
+3. Stage all relevant changes; **never** commit `.env`, credentials, or secrets.
+4. Commit with a concise message if there are uncommitted changes (user push request implies permission to commit).
+5. Push: `git push -u origin main` (or current branch). Do **not** force-push to `main`/`master`.
+6. Report the repository URL after a successful push.
+
+## Safety
+
+- Never update git config.
+- Never use `--force` on `main`/`master` unless the user explicitly requests it.
+- Never skip hooks unless explicitly requested.
+- If push fails due to auth, tell the user to sign in to GitHub (browser, SSH key, or personal access token).

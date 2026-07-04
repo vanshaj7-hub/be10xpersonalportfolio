@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect fill="#e2e8f0" width="800" height="600"/>
+  <rect fill="#cbd5e1" x="120" y="80" width="560" height="360" rx="8"/>
+  <rect fill="#94a3b8" x="160" y="120" width="480" height="280" rx="4"/>
+  <text x="400" y="520" text-anchor="middle" fill="#64748b" font-family="system-ui,sans-serif" font-size="24">EcoTrack</text>
+</svg>
